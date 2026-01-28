@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    padding: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: antiquewhite;
+}
+
+.head {
+    color: rgb(255, 255, 255);
+    background: url("wp3968190.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    text-align: center;
+    border-radius: 10px;
+    width: 403px;
+    height: 144px;
+    margin-left: 380px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+}
+
+.head h1 {
+    padding-top: 115px;
+    font-family: 'Dancing Script', cursive;
+}
+
+h1 {
+    animation: change 5s infinite;
+}
+
+@keyframes change {
+    0% {
+        color: rgb(158, 187, 187);
+    }
+
+    10% {
+
+        color: rgb(195, 184, 160);
+    }
+
+    20% {
+        color: rgb(137, 161, 130);
+    }
+
+    50% {
+        color: rgb(104, 124, 126);
+    }
+
+    70% {
+        color: rgb(116, 119, 139);
+    }
+
+    90% {
+        color: rgb(156, 139, 162);
+    }
+
+    100% {
+        color: rgb(182, 157, 165);
+        /* background-color: rgb(186, 171, 142); */
+    }
+}
+
+
+.nav {
+
+    height: 40px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    margin-top: 120px;
+    /* position: fixed; */
+}
+
+.navul {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding-left: 10px;
+
+}
+
+.navli {
+
+    list-style: none;
+    height: 17px;
+    width: 85px;
+    text-align: center;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(74, 121, 171);
+    font-size: 21px;
+    font-weight: 800;
+}
+
+a:hover {
+    color: rgb(70, 72, 78);
+}
+
+.home {
+    padding-left: 50px;
+    padding-top: 100px;
+
+}
+
+h3 {
+    color: rgb(87, 87, 87);
+    padding: 15px;
+}
+
+.home b {
+    background-color: rgb(190, 147, 91);
+    color: white;
+    border-radius: 9px;
+    padding: 4px;
+}
+
+p {
+    line-height: 27px;
+    color: rgb(101, 100, 100);
+}
+
+.para {
+    padding: 5px;
+}
+.section{
+    display: flex;
+    align-items: center;
+} 
+.web img{
+        height: 318px;
+    width: 400px;
+    border-radius: 20px;
+}
+footer p{
+    color: rgb(70, 90, 90);
+}
+footer{
+    font-size: 12px;
+}
+.foot{
+    color: rgb(35, 106, 106);
+}
+.footeli{
+    color: rgb(40, 68, 68);
+}

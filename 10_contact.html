@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact</title>
+</head>
+<style>
+    body {
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        background-color: antiquewhite;
+
+    }
+
+    .head {
+        color: rgb(255, 255, 255);
+        background: url("wp3968190.png");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        text-align: center;
+        border-radius: 10px;
+        width: 403px;
+        height: 144px;
+        margin-left: 380px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 200px;
+    }
+
+    .head h1 {
+        padding-top: 115px;
+        font-family: 'Dancing Script', cursive;
+    }
+
+    h1 {
+        animation: change 5s infinite;
+    }
+
+    @keyframes change {
+        0% {
+            color: rgb(0, 77, 77);
+        }
+
+        10% {
+
+            color: rgb(255, 179, 0);
+        }
+
+        20% {
+            color: rgb(60, 255, 0);
+        }
+
+        50% {
+            color: rgb(0, 225, 255);
+        }
+
+        70% {
+            color: rgb(0, 38, 255);
+        }
+
+        90% {
+            color: rgb(187, 0, 255);
+        }
+
+        100% {
+            color: rgb(255, 0, 76);
+            /* background-color: rgb(186, 171, 142); */
+        }
+    }
+
+    .nav {
+
+        height: 40px;
+        width: 100%;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        background-color: rgb(255, 255, 255);
+        border-radius: 5px;
+        margin-top: 50px;
+        background-image: url("");
+
+    }
+
+    ul {
+        display: flex;
+        justify-content: space-between;
+        gap: 40px;
+        padding-left: 10px;
+
+    }
+
+    li {
+
+        list-style: none;
+        height: 17px;
+        width: 85px;
+        text-align: center;
+    }
+
+    a {
+        text-decoration: none;
+        color: rgb(74, 121, 171);
+        font-size: 21px;
+        font-weight: 800;
+    }
+
+    a:hover {
+        color: #46484e;
+    }
+
+    .contact {
+        display: flex;
+        padding-left: 50px;
+        padding-right: 50px;
+        padding-top: 100px;
+    }
+
+    form {
+        line-height: 2.3;
+    }
+
+    .web img {
+        height: 400px;
+        width: 600px;
+    }
+    p{
+       color: rgb(44, 72, 74);
+    }
+    h2{
+        color: rgb(61, 61, 61)
+    }
+    button{
+        background-color: rgb(80, 127, 172);
+        color: alicebluex;
+    }
+</style>
+
+<body>
+    <div class="head">
+        <h1>Web Devlopment</h1>
+    </div>
+    <nav class="nav">
+        <ul>
+            <li><a href="10_navbar.html">Home</a></li>
+            <li><a href="10_navabout.html">About</a></li>
+            <li><a href="10_services.html">Services</a></li>
+            <li><a href="10_contact.html">contact</a></li>
+        </ul>
+        <img src="icons8-menu-bar.gif" alt="loding">
+    </nav>
+    <section class="contact">
+        <div class="content">
+            <h2>Contact Us</h2>
+            <p>Have a question or want to work together? We'd love to hear from you!</p>
+
+            <form>
+                Name:<input type="text" placeholder="Your Name" required><br>
+                Email:<input type="email" placeholder="Your Email" required><br>
+                <textarea placeholder="Your Message" rows="4" required></textarea><br>
+                <button type="submit">Send Message</button>
+            </form>
+
+            <div class="conta">
+                <p>Email: shantanubarde@gmail.com</p>
+                <p>Phone: +91 xxxxxxxxxx</p>
+                <p>Location: indore, India</p>
+            </div>
+        </div>
+        <div class="web">
+            <img src="contact-us.webp" alt="loding">
+
+        </div>
+    </section>
+
+
+</body>
+
+</html>

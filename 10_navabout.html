@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <style>
+        body {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            background-color: antiquewhite;
+
+        }
+
+        .head {
+            color: rgb(255, 255, 255);
+            background: url("wp3968190.png");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            text-align: center;
+            border-radius: 10px;
+            width: 403px;
+            height: 144px;
+            margin-left: 380px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 200px;
+        }
+
+        .head h1 {
+            padding-top: 115px;
+            font-family: 'Dancing Script', cursive;
+        }
+
+        h1 {
+            animation: change 5s infinite;
+        }
+
+        @keyframes change {
+            0% {
+                color: rgb(0, 77, 77);
+            }
+
+            10% {
+
+                color: rgb(255, 179, 0);
+            }
+
+            20% {
+                color: rgb(60, 255, 0);
+            }
+
+            50% {
+                color: rgb(0, 225, 255);
+            }
+
+            70% {
+                color: rgb(0, 38, 255);
+            }
+
+            90% {
+                color: rgb(187, 0, 255);
+            }
+
+            100% {
+                color: rgb(255, 0, 76);
+                /* background-color: rgb(186, 171, 142); */
+            }
+        }
+
+        .nav {
+
+            height: 40px;
+            width: 100%;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            background-color: rgb(255, 255, 255);
+            border-radius: 5px;
+            margin-top: 50px;
+            background-image: url("");
+
+        }
+
+        ul {
+            display: flex;
+            justify-content: space-between;
+            gap: 40px;
+            padding-left: 10px;
+
+        }
+
+        li {
+
+            list-style: none;
+            height: 17px;
+            width: 85px;
+            text-align: center;
+        }
+
+        a {
+            text-decoration: none;
+            color: rgb(74, 121, 171);
+            font-size: 21px;
+            font-weight: 800;
+        }
+
+        a:hover {
+            color: rgb(70, 72, 78);
+        }
+
+        section {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .about {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: center;
+            margin-top: 50px;
+            margin-right: 107px;
+            margin-left: 49px;
+        }
+
+        h2 {
+            color: rgb(38, 150, 150);
+        }
+
+        p {
+            color: rgb(44, 72, 74);
+        }
+
+        .web img {
+            height: 200px;
+            width: 300px;
+            border-radius: 10px;
+            margin-right: 40px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="head">
+        <h1>Web Devlopment</h1>
+    </div>
+    <nav class="nav">
+        <ul>
+            <li><a href="10_navbar.html">Home</a></li>
+            <li><a href="10_navabout.html">About</a></li>
+            <li><a href="10_services.html">Services</a></li>
+            <li><a href="10_contact.html">contact</a></li>
+        </ul>
+        <img src="icons8-menu-bar.gif" alt="loding">
+    </nav>
+
+    <section>
+        <div class="about">
+            <h2>About This Web App</h2>
+            <p>This web application is designed to [state purpose, e.g., help users manage tasks efficiently].</p>
+            <p>It was built using HTML, CSS, JavaScript, and [other tools like Bootstrap or React if used].</p>
+            <p>The goal of this project is to [explain goal, e.g., improve productivity by providing a clean and simple
+                interface].</p>
+            <p>This project was developed as part of my learning journey in web development, and it showcases features
+                like<br>
+                [e.g., responsive design, form handling, local storage].</p>
+        </div>
+        <div class="web">
+            <img src="original.webp" alt="loding">
+        </div>
+    </section>
+</body>
+
+</html>

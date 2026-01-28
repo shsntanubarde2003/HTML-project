@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+    background-color: rgb(50, 243, 182);
+
+
+}
+
+.box {
+    background-color: rgb(1, 1, 1);
+    height: 300px;
+    width: 500px;
+    border-radius: 10px;
+    display: flex;
+    gap: 7px;
+    margin-top: 105px;
+    margin-left: 375px;
+    padding: 20px;
+    border: 0px solid ;
+    box-shadow: 20px 10px 5px rgb(33, 81, 66);
+}
+div.box:hover{
+    font-size: 34px;
+    background-color: #191d1c;
+    box-shadow: 25px 15px 5px rgb(50, 242, 182);
+}
+
+#box1,
+#box2,
+#box3 {
+    background-color: rgb(50, 243, 182);
+    height: 12px;
+    width: 12px;
+    border-radius: 50%;
+
+}
+
+#box4 {
+    background-color: rgb(50, 243, 182);
+    height: 12px;
+    width: 400px;
+    border-radius: 3px;
+
+
+}
+
+#box5 {
+    background-color: rgb(50, 243, 182);
+    height: 12px;
+    width: 20px;
+    border-radius: 3px;
+
+
+}
+
+hr {
+    color: rgb(243, 88, 50);
+    background-color: rgb(50, 243, 182);
+    height: 3px;
+    border-radius: 1px;
+    margin-top: -281px;
+    margin-left: 375px;
+    margin-right: 365px;
+}
+
+#para1 {
+    font-size: 170px;
+    margin-left: 509px;
+    margin-right: 242px;
+    font-family: Monospace;
+    color: rgb(50, 243, 182);
+    text-shadow: 3px 3px 4px #000000;
+
+}
+
+#para2 {
+    font-size: 19px;
+    padding-top: 20px;
+    display: block;
+    margin-left: 440px;
+    margin-right: 171px;
+    font-family: Monospace;
+    color: rgb(75, 74, 74);
+    text-shadow: 3px 4px 3px #000000;
+
+}
+button {
+    height: 47px;
+    width: 123px;
+    background-color: black;
+    border:0px solid rgb(0, 0, 0);
+    border-radius: 30px;
+    margin-left: 587px;
+    margin-top: 93px;
+    font-family: Monospace;
+    box-shadow: 9px 5px 8px rgb(33, 81, 66);
+    color: rgb(75, 74, 74);
+    text-shadow: 3px 4px 2px #000000;
+}
+button:hover{
+    font-size: 15px;
+    background-color: #262727;
+    box-shadow: 15px 10px rgb(50, 242, 182);
+    /* rgb(243, 88, 50) */
+}
